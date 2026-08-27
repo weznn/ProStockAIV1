@@ -1,0 +1,1 @@
+It aims to provide and synthesize artificial intelligence analyses of all investment products, including stocks, gold, cryptocurrencies, and commodities, and to show you a predicted future outlook. at microsoft
