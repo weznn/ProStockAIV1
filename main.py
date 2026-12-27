@@ -22,9 +22,10 @@ from anthropic import Anthropic
 # ==========================================
 # 0. API ANAHTARLARI (KODA GÖMÜLÜ)
 # ==========================================
-OPENAI_API_KEY = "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"
-GEMINI_API_KEY = "AQ.Ab8RN6KG93Ux2GrlDC-u-cFhRLmvichTZtzO2T8emnZUlvpJhA"
-CLAUDE_API_KEY = "sk-ant-..."
+import os
+OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY", "")
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
+CLAUDE_API_KEY = os.environ.get("CLAUDE_API_KEY", "")
 
 
 # ==========================================
